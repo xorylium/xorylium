@@ -7,11 +7,12 @@
   <p>17</p>
   <p>multiship  ,  multifandom</p>
   <p> usually at spawn w/friends, or at mha area</p>
-  <p>INT !!!!!!!! ^^</p>
+  <p>INT pls pls !!!!!!!! </p>
 
   <br><br>
 
   <h1>check out my strawpage & sign ata !!</h1>
+  <p>.𖥔 ݁ ˖</p>
 </div>
 
 
