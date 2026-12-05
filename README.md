@@ -15,6 +15,7 @@
   <p>.𖥔 ݁ ˖</p>
   <br>
   <img width="600" alt="Zrzut ekranu 2026-12-05 190905" src="https://github.com/user-attachments/assets/9563f3f7-d8e9-44ba-89c4-0026eba7a02f" />
+  <br>
   <img width="300" height="" alt="Zrzut ekranu 2026-12-05 191130" src="https://github.com/user-attachments/assets/43d36e8e-9cf5-4141-833d-7e35833ad011" />
 </div>
 
