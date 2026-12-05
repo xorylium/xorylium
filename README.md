@@ -1,4 +1,20 @@
-<img width="100%" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
+<div align="center">
+  <img width="600" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
+
+  <br><br>
+
+  <h1>⋆‧°𓏲ּ𝄢</h1>
+  <p>17</p>
+  <p>17</p>
+  <p>INT !!!!!!!! ^^</p>
+
+  <br><br>
+
+  <h1>check out my strawpage & sign ata !!</h1>
+</div>
+
+
+
 
 
 <!--
