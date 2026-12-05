@@ -11,7 +11,7 @@
 
   <br><br>
 
-  <h1>check out my strawpage & sign ata !!</h1>
+  <h1><--check out my strawpage & sign ata !!</h1>
   <p>.𖥔 ݁ ˖</p>
   <br>
   <img width="600" alt="Zrzut ekranu 2026-12-05 190905" src="https://github.com/user-attachments/assets/9563f3f7-d8e9-44ba-89c4-0026eba7a02f" />
