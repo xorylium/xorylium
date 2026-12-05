@@ -1,4 +1,5 @@
-## Hi there 👋
+<img width="320" height="120" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
+
 
 <!--
 **xorylium/xorylium** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
