@@ -1,4 +1,4 @@
-<img width="320" height="120" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
+<img width="100%" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
 
 
 <!--
