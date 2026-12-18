@@ -7,6 +7,8 @@
   <p>multiship  ,  multifandom</p>
   <p> usually at spawn w/friends, or at mha area</p>
   <p>INT pls pls !!!!!!!! </p>
+  <img width="300" alt="kiti gif" src="https://github.com/user-attachments/assets/c7841512-88ee-47a1-ac79-896b758a2f17" />
+
 
   <br><br>
 
