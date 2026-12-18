@@ -1,6 +1,5 @@
 <div align="center">
-  <img width="600" alt="deltarun" src="https://github.com/user-attachments/assets/bad9b5b8-276b-474b-bf0c-5ee0897aae06" />
-
+<img width="600" alt="gifers" src="https://github.com/user-attachments/assets/3cb686a6-be13-48ea-a921-7541338623e0" />
   <br><br>
 
   <h1>⋆‧°𓏲ּ𝄢</h1>
